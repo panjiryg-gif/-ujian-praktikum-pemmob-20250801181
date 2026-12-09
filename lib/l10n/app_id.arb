@@ -1,0 +1,14 @@
+{
+  "@@locale": "id",
+  "appTitle": "Kegiatan Kampus",
+  "register": "Daftar",
+  "cancelRegistration": "Batalkan Pendaftaran",
+  "registrationSummary": "Ringkasan Pendaftaran",
+  "studentName": "Nama Mahasiswa",
+  "eventName": "Nama Kegiatan",
+  "description": "Deskripsi",
+  "joinedEvents": "Kegiatan Diikuti",
+  "location": "Lokasi",
+  "darkMode": "Mode Gelap",
+  "enterStudentName": "Masukkan nama mahasiswa"
+}

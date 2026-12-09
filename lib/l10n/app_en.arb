@@ -1,0 +1,14 @@
+{
+  "@@locale": "en",
+  "appTitle": "Campus Events",
+  "register": "Register",
+  "cancelRegistration": "Cancel Registration",
+  "registrationSummary": "Registration Summary",
+  "studentName": "Student Name",
+  "eventName": "Event Name",
+  "description": "Description",
+  "joinedEvents": "Joined Events",
+  "location": "Location",
+  "darkMode": "Dark Mode",
+  "enterStudentName": "Enter student name"
+}
